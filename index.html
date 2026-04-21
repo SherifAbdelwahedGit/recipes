@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Recipe Kitchen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <h1>🍽️ My Recipe Kitchen</h1>
+    <p>Global flavors, simple code</p>
+  </header>
+
+  <main>
+
+    <h2 class="section-title">🔥 Popular Recipes</h2>
+
+    <div class="carousel">
+      <div class="carousel-track" id="carouselTrack">
+
+        <a class="card pizza" href="recipes/pizza-margherita.html">
+          <h3>Pizza Margherita</h3>
+          <p>Classic Italian simplicity</p>
+        </a>
+
+        <a class="card sushi" href="recipes/sushi.html">
+          <h3>Sushi</h3>
+          <p>Fresh Japanese rolls</p>
+        </a>
+
+        <a class="card burger" href="recipes/hamburger.html">
+          <h3>Hamburger</h3>
+          <p>Juicy grilled classic</p>
+        </a>
+
+        <a class="card tacos" href="recipes/tacos.html">
+          <h3>Tacos</h3>
+          <p>Spicy Mexican street food</p>
+        </a>
+
+        <a class="card carbonara" href="recipes/pasta-carbonara.html">
+          <h3>Pasta Carbonara</h3>
+          <p>Creamy Roman pasta</p>
+        </a>
+
+        <a class="card butter-chicken" href="recipes/butter-chicken.html">
+          <h3>Butter Chicken</h3>
+          <p>Rich Indian curry</p>
+        </a>
+
+        <a class="card croissant" href="recipes/croissant.html">
+          <h3>Croissant</h3>
+          <p>Buttery French pastry</p>
+        </a>
+
+        <a class="card pad-thai" href="recipes/pad-thai.html">
+          <h3>Pad Thai</h3>
+          <p>Thai stir-fried noodles</p>
+        </a>
+
+      </div>
+    </div>
+
+    <h2 class="section-title">⚡ Manage Your Kitchen</h2>
+
+    <div class="center">
+      <a class="button" href="dynamic.html">
+        Open Recipe Manager
+      </a>
+    </div>
+
+  </main>
+
+  <script>
+    const track = document.getElementById("carouselTrack");
+    track.innerHTML += track.innerHTML;
+  </script>
+
+</body>
+</html>

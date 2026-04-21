@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>🍳 Recipe Manager</h1>
+
+  <div class="panel">
+
+    <div class="box">
+      <h3>Add Chef</h3>
+      <input type="text" id="chefName" placeholder="Chef name">
+      <button onclick="addChef()">Add Chef</button>
+
+      <div id="chefList"></div>
+    </div>
+
+    <div class="box">
+      <h3>Add Recipe</h3>
+
+      <input type="hidden" id="id">
+
+      <input type="text" id="title" placeholder="Recipe name">
+
+      <label for="chef">Select Chef</label>
+      <select id="chef"></select>
+
+      <textarea id="ingredients" placeholder="Ingredients"></textarea>
+      <textarea id="steps" placeholder="Steps"></textarea>
+
+      <button onclick="saveRecipe()">Save Recipe</button>
+    </div>
+
+  </div>
+
+  <h2>Recipes</h2>
+  <div id="recipes"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
